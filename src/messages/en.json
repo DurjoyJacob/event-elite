@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "services": "Services",
+    "work": "Our work",
+    "about": "About us",
+    "contact": "Contact",
+    "quote": "Request a quote",
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "lang": {
+    "label": "Language",
+    "en": "English",
+    "bn": "বাংলা"
+  },
+  "footer": {
+    "tagline": "Beyond Extraordinary",
+    "blurb": "Event production, brand activation and creative solutions across Bangladesh.",
+    "rights": "All rights reserved."
+  },
+  "hero": {
+    "tabs": "Event types",
+    "pause": "Pause slideshow",
+    "play": "Play slideshow"
+  },
+  "services": {
+    "all": "All events",
+    "flagship": "Flagship",
+    "filterLabel": "Show services for"
+  },
+  "pillars": {
+    "corporate": "Corporate",
+    "social": "Social",
+    "public": "Public"
+  },
+  "why": {
+    "listLabel": "Common challenges",
+    "problem": "The usual problem",
+    "advantage": "How we handle it"
+  },
+  "portfolio": {
+    "all": "All events",
+    "filterLabel": "Show work for",
+    "open": "View: {caption}",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "engagement": {
+    "bestFor": "Best suited for",
+    "deliverables": "What you get"
+  },
+  "about": {
+    "vision": "Our vision",
+    "mission": "Our mission"
+  },
+  "form": {
+    "name": "Full name",
+    "phone": "Phone number",
+    "email": "Email (optional)",
+    "eventType": "What do you need?",
+    "choose": "Choose one",
+    "eventDate": "Event date (optional)",
+    "message": "Tell us more (optional)",
+    "submit": "Send request",
+    "sending": "Sending...",
+    "again": "Send another request",
+    "failed": "We could not send your request. Please try again or call us.",
+    "errors": {
+      "required": "This field is required.",
+      "phone": "Enter a valid phone number.",
+      "email": "Enter a valid email address.",
+      "tooLong": "Keep it under 2000 characters."
+    }
+  }
+}

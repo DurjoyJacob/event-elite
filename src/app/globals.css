@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Brand tokens taken from the Elite Expertise profile: forest, marigold, gold, plum. */
+@theme inline {
+  --color-forest-900: #082a20;
+  --color-forest-800: #0d3b2e;
+  --color-forest-600: #1b5c48;
+  --color-marigold: #e8931a;
+  --color-gold: #c8982f;
+  --color-plum: #3b1470;
+  --color-ivory: #f7f4ec;
+  --color-ink: #14201b;
+  --color-sand: #ede7d6;
+
+  /* Latin faces first; Bangla glyphs fall through to Anek Bangla automatically. */
+  --font-display: var(--font-display-latin), var(--font-bn), sans-serif;
+  --font-sans: var(--font-body-latin), var(--font-bn), sans-serif;
+}
+
+/* Each event pillar themes the sections it appears in. */
+[data-pillar="corporate"] { --pillar: var(--color-forest-800); --pillar-ink: var(--color-ivory); }
+[data-pillar="social"]    { --pillar: var(--color-plum);       --pillar-ink: var(--color-ivory); }
+[data-pillar="public"]    { --pillar: var(--color-marigold);   --pillar-ink: var(--color-ink); }
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-ivory); color: var(--color-ink); font-family: var(--font-sans); }
+
+:focus-visible { outline: 3px solid var(--color-marigold); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Marquee: two identical copies, track slides by exactly one copy. */
+.marquee-track { display: flex; width: max-content; animation: marquee var(--marquee-duration, 40s) linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
+  .marquee-track { animation: none; }
+}
